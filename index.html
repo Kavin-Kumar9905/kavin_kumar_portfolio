@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Strength Co. | Strength & Conditioning Gym</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#hero">THE STRENGTH CO.</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#classes">Classes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li class="nav-item"><a class="nav-link" href="#trainers">Trainers</a></li>
+            <li class="nav-item"><a class="nav-link" href="#studio">Studio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#visit">Visit</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="text-white d-flex align-items-center position-relative overflow-hidden">
+      <!-- Background Image with Overlay -->
+      <img src="assets/hero-gym.jpg" alt="Gym interior with weights and equipment" class="hero-bg">
+      
+      <div class="container position-relative py-5">
+        <h1 class="display-2 fw-bold text-uppercase">Built for Strength.</h1>
+        <p class="lead mb-4">Structured strength and conditioning classes for every body. No gimmicks. Just work.</p>
+        <a href="#pricing" class="btn btn-danger btn-lg text-uppercase fw-bold px-4 py-3">Start Your Free Trial</a>
+      </div>
+    </section>
+
+    <!-- CLASSES SECTION -->
+    <section id="classes" class="py-5">
+      <div class="container">
+        <h2 class="text-center text-uppercase fw-bold mb-5">Our Classes</h2>
+        <div class="row g-4">
+          <!-- Class 1: Yoga -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card h-100 border-0 shadow-sm">
+              <img src="assets/class-yoga.jpg" class="card-img-top" alt="Person practicing yoga">
+              <div class="card-body">
+                <h3 class="card-title h5 text-uppercase fw-bold">Yoga</h3>
+                <p class="card-text">Improve mobility, balance, and recovery with guided flow sessions.</p>
+              </div>
+            </article>
+          </div>
+          <!-- Class 2: HIIT -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card h-100 border-0 shadow-sm">
+              <img src="assets/class-hiit.jpg" class="card-img-top" alt="Person doing high intensity interval training">
+              <div class="card-body">
+                <h3 class="card-title h5 text-uppercase fw-bold">HIIT</h3>
+                <p class="card-text">High-intensity intervals to build endurance and burn calories fast.</p>
+              </div>
+            </article>
+          </div>
+          <!-- Class 3: Spin -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card h-100 border-0 shadow-sm">
+              <img src="assets/class-spin.jpg" class="card-img-top" alt="Spinning class on stationary bikes">
+              <div class="card-body">
+                <h3 class="card-title h5 text-uppercase fw-bold">Spin</h3>
+                <p class="card-text">Low-impact, high-energy cycling workouts on our state-of-the-art bikes.</p>
+              </div>
+            </article>
+          </div>
+          <!-- Class 4: Strength -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="card h-100 border-0 shadow-sm">
+              <img src="assets/class-strength.jpg" class="card-img-top" alt="Person lifting weights">
+              <div class="card-body">
+                <h3 class="card-title h5 text-uppercase fw-bold">Strength</h3>
+                <p class="card-text">Barbells, kettlebells, and bodyweight training to build raw power.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center text-uppercase fw-bold mb-5">Membership Tiers</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Basic -->
+          <div class="col-12 col-md-4">
+            <div class="card h-100 text-center border-0 shadow-sm">
+              <div class="card-header bg-dark text-white text-uppercase fw-bold">Basic</div>
+              <div class="card-body">
+                <h3 class="display-5 fw-bold">$29<span class="fs-6 fw-normal">/mo</span></h3>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>Gym floor access</li>
+                  <li>2 classes per week</li>
+                  <li>Locker room access</li>
+                </ul>
+                <a href="#visit" class="btn btn-outline-dark w-100">Choose Basic</a>
+              </div>
+            </div>
+          </div>
+          <!-- Standard (Featured) -->
+          <div class="col-12 col-md-4">
+            <div class="card h-100 text-center border-danger border-2 shadow-sm">
+              <div class="card-header bg-danger text-white text-uppercase fw-bold">Standard</div>
+              <div class="card-body">
+                <h3 class="display-5 fw-bold">$49<span class="fs-6 fw-normal">/mo</span></h3>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>24/7 gym access</li>
+                  <li>Unlimited classes</li>
+                  <li>1 personal training session/mo</li>
+                </ul>
+                <a href="#visit" class="btn btn-danger w-100">Choose Standard</a>
+              </div>
+            </div>
+          </div>
+          <!-- Premium -->
+          <div class="col-12 col-md-4">
+            <div class="card h-100 text-center border-0 shadow-sm">
+              <div class="card-header bg-dark text-white text-uppercase fw-bold">Premium</div>
+              <div class="card-body">
+                <h3 class="display-5 fw-bold">$79<span class="fs-6 fw-normal">/mo</span></h3>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>All Standard perks</li>
+                  <li>4 personal training sessions/mo</li>
+                  <li>Guest passes</li>
+                </ul>
+                <a href="#visit" class="btn btn-outline-dark w-100">Choose Premium</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINERS SECTION -->
+    <section id="trainers" class="py-5">
+      <div class="container">
+        <h2 class="text-center text-uppercase fw-bold mb-5">Meet the Trainers</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Trainer 1 -->
+          <div class="col-12 col-md-4">
+            <div class="card border-0 text-center shadow-sm h-100 pt-4">
+              <img src="assets/trainer-1.jpg" class="card-img-top rounded-circle mx-auto" alt="Trainer Marcus Vance" style="width: 180px; height: 180px; object-fit: cover;">
+              <div class="card-body">
+                <h3 class="h5 fw-bold text-uppercase">Marcus Vance</h3>
+                <p class="text-muted mb-0">Strength & Conditioning</p>
+              </div>
+            </div>
+          </div>
+          <!-- Trainer 2 -->
+          <div class="col-12 col-md-4">
+            <div class="card border-0 text-center shadow-sm h-100 pt-4">
+              <img src="assets/trainer-2.jpg" class="card-img-top rounded-circle mx-auto" alt="Trainer Elena Rostova" style="width: 180px; height: 180px; object-fit: cover;">
+              <div class="card-body">
+                <h3 class="h5 fw-bold text-uppercase">Elena Rostova</h3>
+                <p class="text-muted mb-0">Yoga & Mobility</p>
+              </div>
+            </div>
+          </div>
+          <!-- Trainer 3 -->
+          <div class="col-12 col-md-4">
+            <div class="card border-0 text-center shadow-sm h-100 pt-4">
+              <img src="assets/trainer-3.jpg" class="card-img-top rounded-circle mx-auto" alt="Trainer David Chen" style="width: 180px; height: 180px; object-fit: cover;">
+              <div class="card-body">
+                <h3 class="h5 fw-bold text-uppercase">David Chen</h3>
+                <p class="text-muted mb-0">HIIT & Endurance</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDIO GALLERY SECTION -->
+    <section id="studio" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center text-uppercase fw-bold mb-5">Inside the Studio</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <figure class="figure w-100">
+              <img src="assets/gallery-1.jpg" class="figure-img img-fluid rounded shadow-sm" alt="Gym floor with free weights and racks">
+              <figcaption class="figure-caption text-center fw-bold text-uppercase mt-2">Our main strength floor</figcaption>
+            </figure>
+          </div>
+          <div class="col-12 col-md-6">
+            <figure class="figure w-100">
+              <img src="assets/gallery-2.jpg" class="figure-img img-fluid rounded shadow-sm" alt="Cardio and spin area">
+              <figcaption class="figure-caption text-center fw-bold text-uppercase mt-2">Cardio & conditioning zone</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT & CONTACT SECTION -->
+    <section id="visit" class="py-5">
+      <div class="container">
+        <h2 class="text-center text-uppercase fw-bold mb-5">Visit Us</h2>
+        <div class="row g-5">
+          <div class="col-12 col-md-6">
+            <h3 class="h4 text-uppercase fw-bold mb-3">Hours & Location</h3>
+            <ul class="list-group list-group-flush mb-4">
+              <li class="list-group-item d-flex justify-content-between"><span>Mon - Fri</span><span>5:00 AM - 11:00 PM</span></li>
+              <li class="list-group-item d-flex justify-content-between"><span>Saturday</span><span>6:00 AM - 9:00 PM</span></li>
+              <li class="list-group-item d-flex justify-content-between"><span>Sunday</span><span>7:00 AM - 8:00 PM</span></li>
+            </ul>
+            <address class="mb-3">
+              <strong>The Strength Co.</strong><br>
+              88 Ironworks Lane<br>
+              Portland, OR 97209<br>
+              <a href="tel:+15035551234">(503) 555-1234</a>
+            </address>
+            <img src="assets/visitor-map.png" class="img-fluid rounded shadow-sm" alt="Map showing The Strength Co. location">
+          </div>
+
+          <div class="col-12 col-md-6">
+            <h3 class="h4 text-uppercase fw-bold mb-3">Book a Free Trial</h3>
+            <form id="contact-form" novalidate>
+              <div class="mb-3">
+                <label for="contact-name" class="form-label fw-bold">Name</label>
+                <input type="text" id="contact-name" name="name" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label for="contact-email" class="form-label fw-bold">Email</label>
+                <input type="email" id="contact-email" name="email" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label for="contact-interest" class="form-label fw-bold">Interested In</label>
+                <select id="contact-interest" name="interest" class="form-select" required>
+                  <option value="">Choose a class...</option>
+                  <option value="yoga">Yoga</option>
+                  <option value="hiit">HIIT</option>
+                  <option value="spin">Spin</option>
+                  <option value="strength">Strength</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="contact-message" class="form-label fw-bold">Message</label>
+                <textarea id="contact-message" name="message" rows="4" class="form-control" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-danger w-100 text-uppercase fw-bold">Send Inquiry</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-12 col-md-6 text-center text-md-start">
+          <p class="mb-0">&copy; 2026 The Strength Co. All rights reserved.</p>
+        </div>
+        <div class="col-12 col-md-6 text-center text-md-end">
+          <div class="d-inline-flex align-items-center gap-3">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-white text-decoration-none fs-5">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-white text-decoration-none fs-5">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="text-white text-decoration-none fs-5">
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="#hero" class="text-white text-decoration-none ms-2 small">Back to top &uarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (Required for mobile navbar toggle) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
