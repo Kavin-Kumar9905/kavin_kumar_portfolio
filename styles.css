@@ -1,0 +1,270 @@
+/* 1. CUSTOM PROPERTIES — Expense Tracker Palette */
+:root {
+  --color-primary: #0d9488;        
+  --color-primary-dark: #0f766e;   
+  --color-primary-light: #ccfbf1;  
+  --color-charcoal: #1f2937;       
+  --color-slate: #4b5563;          
+  --color-muted: #6b7280;         
+  --color-border: #e5e7eb;         
+  --color-bg: #f9fafb;             
+  --color-white: #ffffff;
+  --color-danger: #dc2626;         
+
+  --font-body: 'Inter', sans-serif;
+  --radius: 0.5rem;
+}
+
+/* 2. BASE */
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-slate);
+  font-size: 0.95rem;
+}
+
+h1, h2, h3, h4, h5 {
+  color: var(--color-charcoal);
+  font-weight: 700;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 3. HEADER */
+.navbar {
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.navbar-brand {
+  font-size: 1.15rem;
+  color: var(--color-white) !important;
+}
+
+/* 4. SUMMARY CARDS */
+.summary-card {
+  border-radius: var(--radius);
+  border-left: 4px solid var(--color-primary) !important;
+}
+
+.summary-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.summary-value {
+  color: var(--color-charcoal);
+  font-weight: 700;
+}
+
+#total-amount {
+  color: var(--color-primary);
+}
+
+/* 5. CARDS & FORMS */
+.card {
+  border-radius: var(--radius);
+}
+
+.card-header {
+  border-bottom: 1px solid var(--color-border);
+  border-radius: var(--radius) var(--radius) 0 0 !important;
+  font-size: 0.95rem;
+  color: var(--color-charcoal);
+}
+
+.form-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--color-charcoal);
+  margin-bottom: 0.35rem;
+}
+
+.form-control,
+.form-select {
+  border-color: var(--color-border);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  padding: 0.55rem 0.75rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.2rem rgba(13, 148, 136, 0.15);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  border-radius: var(--radius);
+  font-weight: 600;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+}
+
+/* 6. FILTER BAR */
+.category-filter {
+  border-radius: var(--radius);
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.35rem 0.75rem;
+  border-color: var(--color-border);
+  color: var(--color-slate);
+}
+
+.category-filter:hover {
+  background-color: var(--color-primary-light);
+  border-color: var(--color-primary);
+  color: var(--color-primary-dark);
+}
+
+/* The active state — applied by JS when a filter is selected */
+.category-filter.active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+#clear-filters {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+#clear-filters:hover {
+  color: var(--color-primary);
+}
+
+/* 7. EXPENSE LIST — containers, populated by JS */
+#expense-list {
+  min-height: 100px;
+}
+
+/* Each expense row — these classes are added by JS */
+.expense-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.expense-row:last-child {
+  border-bottom: none;
+}
+
+.expense-icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--color-primary-light);
+  color: var(--color-primary-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.expense-info {
+  flex: 1;
+  min-width: 0;  /* allows text truncation */
+}
+
+.expense-note {
+  font-weight: 600;
+  color: var(--color-charcoal);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.expense-meta {
+  font-size: 0.78rem;
+  color: var(--color-muted);
+}
+
+.expense-amount {
+  font-weight: 700;
+  color: var(--color-charcoal);
+  white-space: nowrap;
+}
+
+.expense-delete {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  color: var(--color-muted);
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius);
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.expense-delete:hover {
+  color: var(--color-danger);
+  background-color: #fee2e2;
+}
+
+/* Empty state — shown when no expenses match the filter */
+.empty-state {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.empty-state i {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.75rem;
+  color: var(--color-border);
+}
+
+/* 8. FORM ERROR SLOTS */
+.form-error {
+  display: none;
+  color: var(--color-danger);
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+.form-error.is-visible {
+  display: block;
+}
+
+/* 9. FOOTER */
+footer {
+  background-color: var(--color-white);
+}
+
+/* 10. RESPONSIVE ADJUSTMENTS */
+@media (max-width: 991px) {
+  #summary .row {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  #category-filters {
+    gap: 0.4rem;
+  }
+
+  .category-filter {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.6rem;
+  }
+
+  .expense-row {
+    padding: 0.7rem 0.75rem;
+  }
+}
