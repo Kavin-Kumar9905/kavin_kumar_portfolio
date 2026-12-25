@@ -1,0 +1,338 @@
+/* 1. Custom Properties / Palette */
+:root {
+  --color-espresso: #2C221E;
+  --color-caramel: #C87D55;
+  --color-cream: #F7F4EF;
+  --color-text: #3D332E;
+}
+
+/* 2. Base Typography & Global Styles */
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-cream);
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+/* 3. Header & Navbar */
+header .navbar {
+  background-color: var(--color-cream);
+  border-bottom: 1px solid rgba(44, 34, 30, 0.1);
+}
+
+header .navbar .navbar-brand {
+  color: var(--color-espresso);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+header .navbar .nav-link {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+header .navbar .nav-link:hover,
+header .navbar .nav-link:focus {
+  color: var(--color-caramel);
+}
+
+/* 4. Hero Section */
+#hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--color-cream);
+  padding: 3rem 1rem;
+}
+
+#hero h1 {
+  font-size: 2.5rem;
+  color: var(--color-cream);
+}
+
+#hero p {
+  color: var(--color-cream);
+  max-width: 600px;
+}
+
+/* Primary CTA Buttons (Hero & Contact Form) */
+#hero .btn-primary,
+#visit .btn-primary {
+  background-color: var(--color-caramel);
+  border-color: var(--color-caramel);
+  color: var(--color-espresso);
+  padding: 0.75rem 1.75rem;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#hero .btn-primary:hover,
+#hero .btn-primary:focus,
+#visit .btn-primary:hover,
+#visit .btn-primary:focus {
+  background-color: #b06b47;
+  border-color: #b06b47;
+  color: var(--color-espresso);
+}
+
+/* 5. Featured Menu Section */
+#menu {
+  padding: 4rem 0;
+}
+
+#menu h2 {
+  color: var(--color-espresso);
+}
+
+/* Filter Bar */
+.filter-bar .filter-btn {
+  margin: 0 0.25rem;
+  border-radius: 50px;
+  font-weight: 500;
+}
+
+.filter-bar .filter-btn.active {
+  background-color: var(--color-caramel);
+  border-color: var(--color-caramel);
+  color: var(--color-espresso);
+}
+
+.filter-bar .filter-btn:hover {
+  background-color: var(--color-caramel);
+  border-color: var(--color-caramel);
+  color: var(--color-espresso);
+}
+
+.menu-card {
+  border: 1px solid rgba(44, 34, 30, 0.08);
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.menu-card:not(.menu-card--featured) {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.menu-card:not(.menu-card--featured):hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.menu-card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.menu-card .card-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu-card .card-title {
+  color: var(--color-espresso);
+  margin-bottom: 0.5rem;
+}
+
+.menu-card .card-text {
+  color: var(--color-text);
+  margin-bottom: 1rem;
+}
+
+.menu-card .badge {
+  --bs-secondary-rgb: 200, 125, 85;
+  background-color: var(--color-caramel);
+  color: var(--color-espresso);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.45rem 0.75rem;
+}
+
+/* 6. Our Story Section */
+#story {
+  padding: 4rem 0;
+  background-color: #ffffff;
+}
+
+#story h2 {
+  color: var(--color-espresso);
+}
+
+/* 7. Visit & Contact Section */
+#visit {
+  padding: 4rem 0;
+}
+
+#visit h2,
+#visit h3 {
+  color: var(--color-espresso);
+}
+
+#visit .list-group-item {
+  background-color: transparent;
+  color: var(--color-text);
+  border-color: rgba(44, 34, 30, 0.12);
+  padding-left: 0;
+  padding-right: 0;
+}
+
+#visit address {
+  font-style: normal;
+  color: var(--color-text);
+}
+
+#visit address a {
+  color: var(--color-espresso);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+#visit address a:hover,
+#visit address a:focus {
+  color: var(--color-caramel);
+}
+
+#visit .form-label {
+  color: var(--color-espresso);
+  font-weight: 600;
+}
+
+#visit .form-control {
+  border-color: rgba(44, 34, 30, 0.25);
+  border-radius: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  color: var(--color-text);
+  background-color: #ffffff;
+}
+
+#visit .form-control:focus {
+  border-color: var(--color-caramel);
+  box-shadow: 0 0 0 0.25rem rgba(200, 125, 85, 0.25);
+}
+
+/* Validation Error Messages */
+.form-error {
+  display: none;
+  color: #b42318;
+  font-size: 0.875rem;
+  margin-top: 0.35rem;
+}
+
+.form-error.is-visible {
+  display: block;
+}
+
+/* 8. Cart Modal & Cart Items */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(44, 34, 30, 0.08);
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-name {
+  font-weight: 600;
+  color: var(--color-espresso);
+  margin-bottom: 0.15rem;
+}
+
+.cart-item-price {
+  font-size: 0.875rem;
+  color: var(--color-text);
+}
+
+.cart-item-remove {
+  background: none;
+  border: none;
+  color: #b42318;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  transition: color 0.2s ease;
+}
+
+.cart-item-remove:hover {
+  color: #7a1510;
+  text-decoration: underline;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 2rem 0;
+  color: var(--color-text);
+  font-style: italic;
+}
+
+/* 9. Footer */
+footer {
+  background-color: var(--color-espresso);
+  color: var(--color-cream);
+  padding: 2rem 0;
+}
+
+footer p {
+  margin-bottom: 0;
+}
+
+footer .footer-links a {
+  color: var(--color-cream);
+  text-decoration: none;
+  font-size: 1.25rem;
+  transition: color 0.2s ease;
+}
+
+footer .footer-links a:hover,
+footer .footer-links a:focus {
+  color: var(--color-caramel);
+}
+
+footer .footer-links .back-to-top {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+footer .footer-links .back-to-top:hover,
+footer .footer-links .back-to-top:focus {
+  text-decoration: underline;
+}
+
+/* 10. Responsive Breakpoints */
+@media (min-width: 768px) {
+  #hero {
+    min-height: 70vh;
+  }
+
+  #hero h1 {
+    font-size: 3.5rem;
+  }
+}
+
+@media (min-width: 992px) {
+  #hero {
+    min-height: 80vh;
+  }
+}
