@@ -1,0 +1,32 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafb;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+.book-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.book-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.filter-btn.active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: white;
+}
+
+.empty-state i {
+  color: #9ca3af;
+}
+
+#status-select {
+  max-width: 250px;
+}
