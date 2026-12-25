@@ -1,0 +1,194 @@
+/* 1. CUSTOM PROPERTIES */
+:root {
+  --color-bg: #1e1e2e;
+  --color-calc: #282a3a;
+  --color-display: #1a1a28;
+  --color-key: #3a3d52;
+  --color-key-hover: #4a4e68;
+  --color-key-active: #5a5f7d;
+  --color-function: #5c5f77;
+  --color-operator: #f59e0b;
+  --color-operator-hover: #fbbf24;
+  --color-equals: #10b981;
+  --color-equals-hover: #34d399;
+  --color-text: #f1f5f9;
+  --color-muted: #94a3b8;
+
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius: 1rem;
+  --key-radius: 0.6rem;
+  --gap: 0.6rem;
+}
+
+/* 2. BASE */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  font-family: var(--font-body);
+  background: radial-gradient(circle at 30% 20%, #2d2f45 0%, var(--color-bg) 70%);
+  color: var(--color-text);
+}
+
+/* 3. CALCULATOR SHELL */
+.calculator {
+  width: 100%;
+  max-width: 360px;
+  background-color: var(--color-calc);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* 4. DISPLAY */
+.display {
+  display: block;
+  width: 100%;
+  background-color: var(--color-display);
+  border-radius: var(--key-radius);
+  padding: 1.25rem 1rem;
+  margin-bottom: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: clamp(1.75rem, 6vw, 2.5rem);
+  font-weight: 600;
+  text-align: right;
+  color: var(--color-text);
+  overflow-x: auto;
+  white-space: nowrap;
+  min-height: 4.5rem;
+  line-height: 1.2;
+}
+
+.display::-webkit-scrollbar {
+  display: none;
+}
+
+.display.is-error {
+  color: #f87171;
+}
+
+/* 5. KEYPAD — CSS GRID (no Bootstrap) */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap);
+}
+
+/* 6. KEYS */
+.key {
+  border: none;
+  border-radius: var(--key-radius);
+  background-color: var(--color-key);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  font-weight: 500;
+  padding: 1.1rem 0;
+  cursor: pointer;
+  transition: background-color 0.12s ease, transform 0.08s ease;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.key:hover {
+  background-color: var(--color-key-hover);
+}
+
+.key:active {
+  background-color: var(--color-key-active);
+  transform: scale(0.96);
+}
+
+.key:focus-visible {
+  outline: 2px solid var(--color-operator);
+  outline-offset: 2px;
+}
+
+/* Function keys — AC, backspace, % */
+.key--function {
+  background-color: var(--color-function);
+  color: var(--color-text);
+}
+
+.key--function:hover {
+  background-color: var(--color-key-hover);
+}
+
+/* Operator keys — ÷ × − + */
+.key--operator {
+  background-color: var(--color-operator);
+  color: #1e1e2e;
+  font-weight: 600;
+}
+
+.key--operator:hover {
+  background-color: var(--color-operator-hover);
+}
+
+/* Operator active state — the currently selected operator */
+.key--operator.is-active {
+  background-color: #fde68a;
+}
+
+/* Equals */
+.key--equals {
+  background-color: var(--color-equals);
+  color: #062b1f;
+  font-weight: 700;
+}
+
+.key--equals:hover {
+  background-color: var(--color-equals-hover);
+}
+
+/* Zero — spans two columns */
+.key--zero {
+  grid-column: span 2;
+  text-align: left;
+  padding-left: 1.75rem;
+}
+
+/* 7. RESPONSIVE */
+@media (max-width: 380px) {
+  :root {
+    --gap: 0.45rem;
+  }
+
+  .calculator {
+    padding: 0.9rem;
+  }
+
+  .key {
+    font-size: 1.05rem;
+    padding: 0.95rem 0;
+  }
+
+  .key--zero {
+    padding-left: 1.25rem;
+  }
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  .key {
+    transition: none;
+  }
+}
