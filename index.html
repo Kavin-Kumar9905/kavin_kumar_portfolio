@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavin Kumar — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Kavin Kumar</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="eyebrow">Fullstack Developer</p>
+        <h1 id="hero-title">
+          I build clean, usable web interfaces/applications - and I'm <span class="accent">always getting better</span> at it.
+        </h1>
+        <p class="hero-text">
+          I learn fast, ship what I finish, and care about the details that make a page feel right.
+          Open to junior frontend and full-stack roles where I can keep growing.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">See my work</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="work" class="section" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-title">Projects</h2>
+          <p class="section-intro">
+            Five projects, built end to end. Scroll sideways to browse, or read each one in detail.
+          </p>
+        </div>
+
+        <div class="project-scroller" tabindex="0" aria-label="Projects, scroll horizontally">
+          <article class="project-card">
+            <span class="project-num">01</span>
+            <h3>Hearth &amp; Brew — Full-Stack</h3>
+            <p>A coffee shop app with a React frontend and a Spring Boot backend. Menu, filter, persistent cart, and a working contact flow.</p>
+            <ul class="tech-list">
+              <li>React</li>
+              <li>Spring Boot</li>
+              <li>MySQL</li>
+              <li>REST API</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Kavin-Kumar9905/kavin_kumar_portfolio/tree/fullstack-hearth-and-brew" class="link-arrow">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-num">02</span>
+            <h3>Reading Tracker</h3>
+            <p>A personal bookshelf built in React with React Router. Add books, move them between states, and keep everything after a refresh.</p>
+            <ul class="tech-list">
+              <li>React</li>
+              <li>React Router</li>
+              <li>Bootstrap</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Kavin-Kumar9905/kavin_kumar_portfolio/tree/frontend-react-reading-tracker" class="link-arrow">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-num">03</span>
+            <h3>Expense Tracker</h3>
+            <p>An interactive expense tracker with filtering, monthly totals, category summaries, and Local Storage persistence.</p>
+            <ul class="tech-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Bootstrap</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Kavin-Kumar9905/kavin_kumar_portfolio/tree/html-bootstrap-css-js" class="link-arrow">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-num">04</span>
+            <h3>The Strength Co.</h3>
+            <p>A responsive gym landing page with class cards, membership tiers, trainer profiles, and a visitor section.</p>
+            <ul class="tech-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Bootstrap</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Kavin-Kumar9905/kavin_kumar_portfolio/tree/html-bootstrap-css" class="link-arrow">GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <span class="project-num">05</span>
+            <h3>Calculator</h3>
+            <p>A vanilla JavaScript calculator with keyboard support, chained operations, decimal handling, and clean error states.</p>
+            <ul class="tech-list">
+              <li>HTML</li>
+              <li>CSS Grid</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Kavin-Kumar9905/kavin_kumar_portfolio/tree/simple-calculator" class="link-arrow">GitHub →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section--alt" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">A short story</h2>
+        </div>
+        <div class="about-body">
+          <p>
+            I'm Kavin. I started with Java and Spring Boot, then spent most of this year building
+            interfaces - because the frontend is where a user actually feels the work.
+          </p>
+          <p>
+            I'm early in my career and I know it. What I bring is the habit of finishing: every
+            project here was planned, built, broken, fixed, and shipped. I read documentation,
+            debug my own code, and ask better questions than I did a month ago.
+          </p>
+          <p>
+            If you're hiring for a junior role and want someone who will stay curious and keep
+            leveling up - I'd like to talk.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Toolkit</p>
+          <h2 id="skills-title">Skills</h2>
+          <p class="section-intro">Grouped by where I use them - not just a wall of logos.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul class="skill-list">
+              <li>HTML5 &amp; semantic markup</li>
+              <li>CSS3 - Flexbox, Grid</li>
+              <li>Responsive design</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React - hooks, Router</li>
+              <li>Bootstrap 5</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Backend</h3>
+            <ul class="skill-list">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>REST APIs</li>
+              <li>MySQL</li>
+              <li>JDBC &amp; JPA basics</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <ul class="skill-list">
+              <li>Git &amp; GitHub</li>
+              <li>VS Code</li>
+              <li>Vite</li>
+              <li>Postman</li>
+              <li>Chrome DevTools</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Working style</h3>
+            <ul class="skill-list">
+              <li>Read the docs, then decide</li>
+              <li>Debug until it makes sense</li>
+              <li>Plan before building</li>
+              <li>Ask questions early</li>
+              <li>Keep learning, every week</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--alt" aria-labelledby="contact-title">
+      <div class="container contact-wrap">
+        <p class="eyebrow">Say hello</p>
+        <h2 id="contact-title">Let's build something.</h2>
+        <p class="contact-text">
+          I'm looking for a junior frontend and backend roles or full-stack role where I can contribute full time.
+          If that sounds like your team, send a note.
+        </p>
+        <a href="mailto:kavinkumardes@gmail.com" class="btn btn-primary">Email me</a>
+
+        <ul class="contact-links">
+          <li><a href="https://github.com/Kavin-Kumar9905/kavin_kumar_portfolio" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="www.linkedin.com/in/kavin-kumar-venkatachalam-684001185" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="kavinkumardes@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Kavin Kumar. Built with HTML &amp; CSS.</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
